@@ -1,0 +1,14 @@
+/Users/yuxuannn/Desktop/930/bin/Debug/net8.0/930
+/Users/yuxuannn/Desktop/930/bin/Debug/net8.0/930.deps.json
+/Users/yuxuannn/Desktop/930/bin/Debug/net8.0/930.runtimeconfig.json
+/Users/yuxuannn/Desktop/930/bin/Debug/net8.0/930.dll
+/Users/yuxuannn/Desktop/930/bin/Debug/net8.0/930.pdb
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.AssemblyInfoInputs.cache
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.AssemblyInfo.cs
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.csproj.CoreCompileInputs.cache
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.dll
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/refint/930.dll
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.pdb
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/930.genruntimeconfig.cache
+/Users/yuxuannn/Desktop/930/obj/Debug/net8.0/ref/930.dll
